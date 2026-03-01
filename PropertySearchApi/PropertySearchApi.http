@@ -1,0 +1,6 @@
+@PropertySearchApi_HostAddress = http://localhost:5078
+
+GET {{PropertySearchApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
